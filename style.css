@@ -1,0 +1,886 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+* {
+    margin: 0 auto;
+    padding: 0 auto;
+    box-sizing: border-box;
+}
+
+.flex {
+    display: flex;
+}
+
+:root {
+    --main-color: #9C2482;
+    --black-color: #121212;
+    --gray-color: #524848;
+    --white-color: #F5F5F5;
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* ---------------------------- HEADER --------------------------*/
+.container {
+    width: 1600px;
+    height: 91px;
+    background-color: var(--main-color);
+}
+
+.header-wrap {
+    justify-content: space-around;
+    align-items: center;
+    gap: 130px;
+}
+
+.menu1 {
+    width: 201px;
+    height: 51px;
+    gap: 10px;
+    margin-top: 20px;
+    margin-left: 90px;
+}
+
+.p01 {
+    font-family: "Playfair Display", serif;
+    font-weight: 300;
+    font-size: 32px;
+    line-height: 51px;
+    text-align: center;
+    color: var(--white-color);
+}
+
+.menu {
+    width: 678px;
+    height: 28px;
+    gap: 60px;
+    margin-top: 31px;
+}
+
+.menu a {
+    white-space: nowrap;
+    width: 130px;
+    height: 26px;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 26px;
+    color: var(--white-color);
+}
+
+.button {
+    margin-right: 90px;
+    margin-top: 18px;
+    width: 270px;
+    height: 55px;
+    border: 1px solid var(--white-color);
+    background-color: none;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.button .btn {
+    width: 164px;
+    height: 32px;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 32px;
+    color: var(--white-color);
+    white-space: nowrap;
+}
+
+.button:hover {
+    animation: background-color 10s ease, color 5s ease;
+}
+
+@keyframes background-color {
+    0% {
+        background-color: rgba(210, 8, 136, 0.655);
+    }
+
+    100% {
+        background-color: rgba(210, 8, 136, 0.655);
+    }
+}
+
+.buto {
+    width: 194px;
+    height: 32px;
+    gap: 10px;
+    margin-top: 11px;
+}
+
+.tel {
+    width: 30px;
+    height: 30px;
+}
+
+/* ------------------------------------------------- MAIN -------------------------------------------------*/
+
+/* ---------------------------- SECTION 1 --------------------------*/
+.container1-main {
+    width: 1600px;
+    height: 694px;
+    background-image: url(/image/fon1.png);
+}
+
+.main-wrap1 {
+    justify-content: space-around;
+    align-items: center;
+}
+
+.p1 {
+    font-family: "Playfair Display", serif;
+    font-weight: 600;
+    font-size: 54px;
+    line-height: 87px;
+    text-align: left;
+    color: var(--main-color);
+    margin-left: 90px;
+    padding: 260px 0px 20px 0px;
+}
+
+.p2 {
+    width: 459px;
+    height: 51px;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 26px;
+    text-align: left;
+    color: var(--gray-color);
+    margin-left: 90px;
+    padding: 0px 0px 70px 0px;
+}
+
+.button1 {
+    width: 268px;
+    height: 54px;
+    border: none;
+    background-color: var(--main-color);
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    padding: 13px;
+    margin-left: 90px;
+}
+
+.button1 .btn1 {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 29px;
+    color: var(--white-color);
+}
+
+.button1:hover {
+    animation: pulse 1s infinite;
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.1);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+.menu-main {
+    width: 318px;
+    height: 25px;
+    gap: 30px;
+    margin-left: 90px;
+    margin-top: 150px;
+}
+
+.pp11 {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 26px;
+    color: var(--gray-color);
+}
+
+/* ---------------------------- SECTION 2 --------------------------*/
+.container2-main {
+    margin-top: 90px;
+    width: 1600px;
+    height: 628px;
+}
+
+.main-wrap2 {
+    justify-content: space-around;
+    align-items: center;
+}
+
+.p3 {
+    font-family: "Playfair Display", serif;
+    font-weight: 600;
+    font-size: 40px;
+    line-height: 64px;
+    text-align: center;
+    color: var(--main-color);
+}
+
+.menu-main2 {
+    gap: 50px;
+    width: 1437px;
+    height: 500px;
+    margin-top: 30px;
+}
+
+.img1 {
+    position: absolute;
+    top: 1350px;
+    left: 116px;
+}
+
+.img2 {
+    position: absolute;
+    top: 1334px;
+    left: 103px;
+    z-index: -1;
+}
+
+.p4-2 {
+    font-family: "Playfair Display", serif;
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 39px;
+    text-align: left;
+    color: var(--black-color);
+}
+
+.p4 {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 39px;
+    text-align: left;
+    color: var(--black-color);
+}
+
+.p5 {
+    width: 450px;
+    height: 260px;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 26px;
+    text-align: left;
+    color: var(--gray-color);
+    margin-top: 10px;
+    margin-left: 1px;
+}
+
+.button2 {
+    width: 222px;
+    height: 54px;
+    border: none;
+    background-color: var(--main-color);
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    padding: 13px;
+    margin-top: 30px;
+}
+
+.button2 .btn2 {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 29px;
+    color: var(--white-color);
+}
+
+.button2:hover {
+    animation: pulse 1s infinite;
+}
+
+/* ---------------------------- SECTION 3 --------------------------*/
+.container3-main {
+    margin-top: 70px;
+    width: 1600px;
+    height: 535px;
+}
+
+.main-wrap3 {
+    justify-content: space-around;
+    align-items: center;
+}
+
+.menu-main3 {
+    gap: 10px;
+    margin-top: 40px;
+    margin-left: 100px;
+    margin-right: 100px;
+}
+
+.sec3 {
+    width: 290px;
+    height: 294px;
+}
+
+.p6 {
+    margin-top: 40px;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 500;
+    font-size: 24px;
+    line-height: 39px;
+    text-align: center;
+    color: var(--black-color);
+}
+
+.p7 {
+    margin-top: 40px;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 25px;
+    text-align: left;
+    color: var(--gray-color);
+}
+
+.img01 {
+    margin-left: 112px;
+}
+
+.hr1 {
+    position: absolute;
+    top: 1770px;
+}
+
+.hr2 {
+    position: absolute;
+    top: 1850px;
+}
+
+/* ---------------------------- SECTION 4 --------------------------*/
+.container4-main {
+    margin-top: 30px;
+    width: 1600px;
+    height: 511px;
+}
+
+.main-wrap4 {
+    justify-content: space-around;
+    align-items: center;
+}
+
+.menu-main4 {
+    gap: 30px;
+    margin-top: 25px;
+    margin-left: 170px;
+}
+
+.p8 {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 38px;
+    text-align: left;
+    color: var(--black-color);
+    margin-right: 800px;
+    margin-bottom: 30px;
+}
+
+.p9 {
+    margin-left: 0px;
+    width: 603px;
+    height: 116px;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 26px;
+    text-align: left;
+    color: var(--gray-color);
+}
+
+.button3 {
+    width: 290px;
+    height: 67px;
+    border: none;
+    background-color: var(--main-color);
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+.button3 .btn3 {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 29px;
+    color: var(--white-color);
+}
+
+.button3:hover {
+    animation: pulse 1s infinite;
+}
+
+.stila1 {
+    position: absolute;
+    top: 2420px;
+    left: 80px;
+}
+
+.stila2 {
+    position: absolute;
+    top: 2410px;
+    left: 1500px;
+}
+
+.lilia {
+    position: absolute;
+    top: 2430px;
+    left: 1130px;
+}
+
+/* ---------------------------- SECTION 5 --------------------------*/
+.container5-main {
+    margin-top: 100px;
+    width: 1600px;
+    height: 708px;
+}
+
+.main-wrap5 {
+    justify-content: space-around;
+    align-items: center;
+}
+
+.menu-main5 {
+    gap: 70px;
+    margin-top: 30px;
+    margin-left: 242px;
+    width: 1115px;
+    height: 38px;
+}
+
+.menu-main5-2 {
+    gap: 40px;
+    margin-top: 20px;
+    margin-left: 170px;
+    margin-right: 160px;
+}
+
+.p10 {
+    width: 250px;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 38px;
+    text-align: center;
+    color: var(--gray-color);
+    white-space: nowrap;
+}
+
+.p10-2 {
+    width: 250px;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 38px;
+    text-align: center;
+    color: var(--black-color);
+    white-space: nowrap;
+}
+
+.p11 {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 29px;
+    text-align: center;
+    color: var(--main-color);
+    margin-top: 15px;
+}
+
+.p12 {
+    width: 400px;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 29px;
+    text-align: center;
+    color: var(--gray-color);
+    margin-top: 15px;
+}
+
+.imgg01 {
+    margin-left: 40px;
+}
+
+.stila01 {
+    position: absolute;
+    top: 3059px;
+    left: 90px;
+}
+
+.stila02 {
+    position: absolute;
+    top: 3059px;
+    left: 1500px;
+}
+
+/* ---------------------------- SECTION 6 --------------------------*/
+.container6-main {
+    margin-top: 10px;
+    width: 1600px;
+    height: 911px;
+}
+
+.main-wrap6 {
+    justify-content: space-around;
+    align-items: center;
+}
+
+.menu-main6 {
+    gap: 20px;
+    margin-top: 30px;
+    margin-left: 90px;
+    width: 1115px;
+    height: 38px;
+}
+
+.p02 {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 39px;
+    text-align: left;
+    color: var(--black-color);
+    padding: 20px 0px;
+}
+
+.p03 {
+    width: 540px;
+    height: 130px;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 26px;
+    text-align: left;
+    color: var(--gray-color);
+    margin-left: 1px;
+    margin-top: 20px;
+    margin-bottom: 30px;
+}
+
+.p033 {
+    width: 640px;
+    height: 130px;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 26px;
+    text-align: left;
+    color: var(--gray-color);
+    margin-left: 1px;
+    margin-top: 20px;
+    margin-bottom: 30px;
+}
+
+.button4 {
+    width: 222px;
+    height: 55px;
+    border: none;
+    background-color: var(--main-color);
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    padding: 15px;
+    margin-top: 650px;
+    margin-left: 690px;
+}
+
+.button4 .btn4 {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 29px;
+    color: var(--white-color);
+}
+
+.button4:hover {
+    animation: pulse 1s infinite;
+}
+
+
+/* ---------------------------- SECTION 7 --------------------------*/
+.container7-main {
+    margin-top: 30px;
+    width: 1600px;
+    height: 410px;
+}
+
+.main-wrap7 {
+    justify-content: space-around;
+    align-items: center;
+}
+
+.menu-main7 {
+    gap: 20px;
+    margin-top: 50px;
+    margin-left: 150px;
+    width: 1115px;
+    height: 38px;
+}
+
+.bord1 {
+    border: 1px solid var(--main-color);
+    width: 640px;
+    height: 240px;
+    padding: 20px 35px;
+}
+
+.p04 {
+    font-family: "Inter", sans-serif;
+    font-weight: 500;
+    font-size: 24px;
+    line-height: 39px;
+    text-align: left;
+    color: var(--main-color);
+}
+
+.p05 {
+    width: 559px;
+    height: 130px;
+    font-family: "Inter", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 26px;
+    text-align: left;
+    color: var(--gray-color);
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
+.zirka1 {
+    position: absolute;
+    top: 4550px;
+    left: 605px;
+}
+
+.zirka2 {
+    position: absolute;
+    top: 4550px;
+    left: 1250px;
+}
+
+.stila03 {
+    position: absolute;
+    top: 4630px;
+    left: 80px;
+}
+
+.stila04 {
+    position: absolute;
+    top: 4630px;
+    left: 1500px;
+}
+
+/* ---------------------------- SECTION 8 --------------------------*/
+.container8-main {
+    margin-top: 50px;
+    width: 1600px;
+    height: 535px;
+}
+
+.main-wrap8 {
+    justify-content: space-around;
+    align-items: center;
+}
+
+.menu-main8 {
+    gap: 30px;
+    margin-left: 90px;
+}
+
+.p06 {
+    margin-left: 1px;
+    width: 627px;
+    height: 116px;
+    font-family: "Playfair Display", serif;
+    font-weight: 600;
+    font-size: 36px;
+    line-height: 58px;
+    text-align: left;
+    color: var(--main-color);
+}
+
+.show1 {
+    margin-top: 20px;
+    width: 608px;
+    height: 43px;
+    border: none;
+    border-bottom: 1px solid var(--gray-color);
+    font-family: "Montserrat", sans-serif;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 39px;
+    color: var(--black-color);
+
+}
+
+.show2 {
+    margin-right: 45px;
+    margin-top: 30px;
+    width: 280px;
+    height: 43px;
+    border: none;
+    border-bottom: 1px solid var(--gray-color);
+    font-family: "Montserrat", sans-serif;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 39px;
+    color: var(--black-color);
+
+}
+
+.button5 {
+    width: 222px;
+    height: 55px;
+    border: none;
+    background-color: var(--main-color);
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    padding: 15px;
+    margin-top: 80px;
+    margin-left: 390px;
+}
+
+.button5 .btn5 {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 29px;
+    color: var(--white-color);
+}
+
+.button5:hover {
+    animation: pulse 1s infinite;
+}
+
+/* ---------------------------- SECTION 9 --------------------------*/
+.container9-main {
+    margin-top: 80px;
+    width: 1600px;
+    height: 492px;
+}
+
+.main-wrap9 {
+    justify-content: space-around;
+    align-items: center;
+}
+
+.menu-main9 {
+    margin-top: 30px;
+    gap: 30px;
+    margin-right: 120px;
+    margin-left: 90px;
+}
+
+.p07 {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 39px;
+    text-align: left;
+    color: var(--black-color);
+    margin-bottom: 5px;
+}
+
+.p08 {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 39px;
+    text-align: left;
+    color: var(--main-color);
+    margin-bottom: 10px;
+}
+
+.button6 {
+    width: 230px;
+    height: 55px;
+    border: none;
+    background-color: var(--main-color);
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    padding: 15px;
+    margin-top: 30px;
+}
+
+.button6 .btn6 {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 29px;
+    color: var(--white-color);
+}
+
+.button6:hover {
+    animation: pulse 1s infinite;
+}
+
+/* ---------------------------- FOOTER --------------------------*/
+
+.container-footer {
+    background-color: var(--main-color);
+    width: 1600px;
+    height: 170px;
+    margin-top: 120px;
+}
+
+.footer-wrap {
+    justify-content: space-around;
+    align-items: center;
+}
+
+.footer-menu {
+    gap: 50px;
+}
+
+.menu22 {
+    width: 201px;
+    height: 51px;
+    gap: 10px;
+    margin-top: 30px;
+    margin-left: 90px;
+}
+
+.p09 {
+    margin-top: 30px;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 26px;
+    text-align: left;
+    color: var(--white-color);
+}
+
+.p010 {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 26px;
+    text-align: left;
+    color: var(--white-color);
+}
